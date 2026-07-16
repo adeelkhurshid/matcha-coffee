@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   description: "Experience the perfect fusion of ceremonial grade matcha and creamy oat milk.",
 };
 
-import { Analytics } from "@vercel/analytics/react";
+import { Analytics } from "@vercel/analytics/next";
 
 export default function RootLayout({
   children,
