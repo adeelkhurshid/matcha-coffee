@@ -114,7 +114,7 @@ function Testimonials() {
           transition={{ duration: 1, ease: "easeOut" }}
         >
           <h2 className="text-3xl md:text-5xl lg:text-7xl font-medium tracking-tight text-white/80 leading-tight mb-12">
-            "A masterclass in modern refreshment. The perfect balance of earthy notes and silky smoothness."
+            &quot;A masterclass in modern refreshment. The perfect balance of earthy notes and silky smoothness.&quot;
           </h2>
           <div className="flex flex-col items-center gap-2">
             <div className="w-12 h-px bg-white/20 mb-4" />
